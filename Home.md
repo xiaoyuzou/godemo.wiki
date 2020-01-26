@@ -1,4 +1,4 @@
-# Home of Go learn wiki page.
+# start go here...
 
 
 
